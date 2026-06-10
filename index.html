@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Green Method – Natural Herbal Products</title>
+  <meta name="description" content="Pure, natural herbal products made without preservatives. Sourced from earth, delivered purely to you." />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <!-- Edit the nav links or logo text here -->
+  <nav class="navbar">
+    <a href="/" class="logo">
+      <img src="/images/logo-leaf.png" alt="The Green Method logo" class="logo-img" />
+      <span class="logo-text">The Green Method</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="active">Home</a></li>
+      <li><a href="/products.html">Shop</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="document.getElementById('nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <!-- Edit the headline, subtext, and button text below -->
+  <section class="hero">
+    <img src="/images/hero_herbs.jpg" alt="Fresh botanical herbs" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">&#10022; 100% Preservative Free</span>
+      <h1>Purity in<br /><em>Every drop.</em></h1>
+      <p>
+        Discover our collection of handcrafted herbal remedies and natural care
+        products. Sourced directly from earth, delivered purely to you.
+      </p>
+      <a href="/products.html" class="btn btn-primary">Shop Botanicals &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST BADGES ===================== -->
+  <!-- Edit or add feature items here -->
+  <section class="features-strip">
+    <div class="feature-item">
+      <span class="feature-icon">🌿</span>
+      <div>
+        <strong>No Preservatives</strong>
+        <p>Every product is made fresh with pure botanicals only.</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">🌍</span>
+      <div>
+        <strong>Ethically Sourced</strong>
+        <p>Herbs responsibly harvested from nature.</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">✋</span>
+      <div>
+        <strong>Handcrafted</strong>
+        <p>Small-batch production for quality and care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED PRODUCTS ===================== -->
+  <!-- To add a product: copy one <a class="product-card">…</a> block and edit the text inside -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Featured Products</h2>
+      <a href="/products.html" class="link-more">View all &rarr;</a>
+    </div>
+    <div class="product-grid">
+
+      <!-- PRODUCT 1 — Edit name, category, description and icon below -->
+      <a href="/products.html#chamomile-calm-tea" class="product-card">
+        <div class="card-image">🌼</div>
+        <div class="card-body">
+          <span class="category-badge">Teas &amp; Infusions</span>
+          <h3>Chamomile Calm Tea</h3>
+          <p>A soothing bedtime blend to ease stress and promote restful sleep.</p>
+        </div>
+      </a>
+
+      <!-- PRODUCT 2 -->
+      <a href="/products.html#elderberry-immune-tincture" class="product-card">
+        <div class="card-image">🫐</div>
+        <div class="card-body">
+          <span class="category-badge">Tinctures</span>
+          <h3>Elderberry Immune Tincture</h3>
+          <p>A potent extract to support immune resilience through seasonal changes.</p>
+        </div>
+      </a>
+
+      <!-- PRODUCT 3 -->
+      <a href="/products.html#calendula-healing-balm" class="product-card">
+        <div class="card-image">🌻</div>
+        <div class="card-body">
+          <span class="category-badge">Salves &amp; Balms</span>
+          <h3>Calendula Healing Balm</h3>
+          <p>A gentle multi-purpose balm for dry skin, minor cuts, and irritation.</p>
+        </div>
+      </a>
+
+      <!-- PRODUCT 4 -->
+      <a href="/products.html#rose-aloe-face-serum" class="product-card">
+        <div class="card-image">🌹</div>
+        <div class="card-body">
+          <span class="category-badge">Skincare</span>
+          <h3>Rose &amp; Aloe Face Serum</h3>
+          <p>A hydrating serum to soothe and nourish all skin types.</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <!-- Edit the heading, paragraphs, and image here -->
+  <section class="section about-section" id="about">
+    <div class="about-image">
+      <img src="/images/about-ingredients.png" alt="Natural herbal ingredients" />
+    </div>
+    <div class="about-text">
+      <span class="section-label">Our Story</span>
+      <h2>Born from a belief in nature's power</h2>
+      <p>
+        The Green Method was founded on a simple principle: what you put on and in your
+        body should come straight from the earth, untouched by synthetic chemicals or
+        preservatives.
+      </p>
+      <p>
+        Every product is crafted in small batches using only wild-harvested or organically
+        grown botanicals. No fillers, no shortcuts — just pure, honest remedies the way
+        nature intended.
+      </p>
+      <a href="/products.html" class="btn btn-outline">Explore Our Range &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <!-- Edit your contact details here -->
+  <section class="section contact-section" id="contact">
+    <h2>Get in Touch</h2>
+    <p>Questions about our products or ingredients? We'd love to hear from you.</p>
+    <div class="contact-info">
+      <p>&#128231; <a href="mailto:hello@thegreenmethod.com">hello@thegreenmethod.com</a></p>
+      <p>&#128205; Cape Town, South Africa</p>
+      <p>&#128247; <a href="https://instagram.com/thegreenmethod" target="_blank">@thegreenmethod</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <!-- Edit footer links and copyright here -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">The Green Method</span>
+        <p>Pure herbal products. No preservatives. Ever.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/products.html">Shop</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="/products.html#teas">Teas &amp; Infusions</a></li>
+          <li><a href="/products.html#tinctures">Tinctures</a></li>
+          <li><a href="/products.html#salves">Salves &amp; Balms</a></li>
+          <li><a href="/products.html#supplements">Supplements</a></li>
+          <li><a href="/products.html#skincare">Skincare</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <!-- Edit the copyright year below -->
+      <p>&copy; 2025 The Green Method. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

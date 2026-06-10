@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop – The Green Method</title>
+  <meta name="description" content="Browse our full range of natural herbal products. No preservatives, ever." />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar">
+    <a href="/" class="logo">
+      <img src="/images/logo-leaf.png" alt="The Green Method logo" class="logo-img" />
+      <span class="logo-text">The Green Method</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/products.html" class="active">Shop</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="document.getElementById('nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- ===================== PAGE HEADER ===================== -->
+  <div class="page-header">
+    <h1>Our Products</h1>
+    <p>Handcrafted with pure botanicals. No preservatives, no shortcuts.</p>
+  </div>
+
+  <!-- ===================== CATEGORY FILTER ===================== -->
+  <!-- These buttons filter the product list. The data-category value must match
+       the id on each category section below -->
+  <div class="category-filter">
+    <button class="filter-btn active" onclick="filterCategory('all')">All</button>
+    <button class="filter-btn" onclick="filterCategory('teas')">Teas &amp; Infusions</button>
+    <button class="filter-btn" onclick="filterCategory('tinctures')">Tinctures</button>
+    <button class="filter-btn" onclick="filterCategory('salves')">Salves &amp; Balms</button>
+    <button class="filter-btn" onclick="filterCategory('supplements')">Supplements</button>
+    <button class="filter-btn" onclick="filterCategory('skincare')">Skincare</button>
+  </div>
+
+  <!-- ===================== PRODUCTS ===================== -->
+  <!-- HOW TO ADD A PRODUCT:
+       1. Copy any product article block below.
+       2. Change the id to match the product name (used for links from homepage).
+       3. Edit the name, category badge, description, ingredients, and icon.
+       4. Set the correct data-category attribute to match a filter above.
+       To remove a product: delete its <article> block. -->
+
+  <main class="products-main">
+
+    <!-- ===== TEAS & INFUSIONS ===== -->
+    <section class="category-section" id="teas" data-category="teas">
+      <h2 class="category-heading">Teas &amp; Infusions</h2>
+      <div class="product-grid">
+
+        <article class="product-card full-card" id="chamomile-calm-tea" data-category="teas">
+          <div class="card-image large">🌼</div>
+          <div class="card-body">
+            <span class="category-badge">Teas &amp; Infusions</span>
+            <h3>Chamomile Calm Tea</h3>
+            <p class="product-desc">A soothing bedtime blend to ease stress and promote restful sleep.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <!-- Edit ingredients list below — each <li> is one ingredient -->
+              <ul>
+                <li>Chamomile flowers</li>
+                <li>Lavender buds</li>
+                <li>Passionflower</li>
+                <li>Lemon balm leaf</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card full-card" id="nettle-mint-vitality-tea" data-category="teas">
+          <div class="card-image large">🌱</div>
+          <div class="card-body">
+            <span class="category-badge">Teas &amp; Infusions</span>
+            <h3>Nettle &amp; Mint Vitality Tea</h3>
+            <p class="product-desc">A refreshing daily tonic rich in minerals and natural energy.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Nettle leaf</li>
+                <li>Peppermint leaf</li>
+                <li>Spearmint</li>
+                <li>Dandelion leaf</li>
+                <li>Oat straw</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== TINCTURES ===== -->
+    <section class="category-section" id="tinctures" data-category="tinctures">
+      <h2 class="category-heading">Tinctures</h2>
+      <div class="product-grid">
+
+        <article class="product-card full-card" id="elderberry-immune-tincture" data-category="tinctures">
+          <div class="card-image large">🫐</div>
+          <div class="card-body">
+            <span class="category-badge">Tinctures</span>
+            <h3>Elderberry Immune Tincture</h3>
+            <p class="product-desc">A potent herbal extract to support immune resilience through seasonal changes.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Elderberry (Sambucus nigra)</li>
+                <li>Echinacea root</li>
+                <li>Rose hips</li>
+                <li>Astragalus root</li>
+                <li>Vegetable glycerin (base)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card full-card" id="valerian-calm-tincture" data-category="tinctures">
+          <div class="card-image large">🌾</div>
+          <div class="card-body">
+            <span class="category-badge">Tinctures</span>
+            <h3>Valerian Calm Tincture</h3>
+            <p class="product-desc">A traditional herbal extract to soothe the nervous system and encourage natural sleep.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Valerian root</li>
+                <li>Skullcap</li>
+                <li>Hops flower</li>
+                <li>Vegetable glycerin (base)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SALVES & BALMS ===== -->
+    <section class="category-section" id="salves" data-category="salves">
+      <h2 class="category-heading">Salves &amp; Balms</h2>
+      <div class="product-grid">
+
+        <article class="product-card full-card" id="arnica-muscle-relief-salve" data-category="salves">
+          <div class="card-image large">🌿</div>
+          <div class="card-body">
+            <span class="category-badge">Salves &amp; Balms</span>
+            <h3>Arnica Muscle Relief Salve</h3>
+            <p class="product-desc">A warming topical balm for sore muscles and minor joint discomfort.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Arnica flowers</li>
+                <li>Beeswax</li>
+                <li>Coconut oil</li>
+                <li>St. John's Wort</li>
+                <li>Comfrey leaf</li>
+                <li>Eucalyptus essential oil</li>
+                <li>Peppermint essential oil</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card full-card" id="calendula-healing-balm" data-category="salves">
+          <div class="card-image large">🌻</div>
+          <div class="card-body">
+            <span class="category-badge">Salves &amp; Balms</span>
+            <h3>Calendula Healing Balm</h3>
+            <p class="product-desc">A gentle multi-purpose balm for dry skin, minor cuts, and irritation.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Calendula petals</li>
+                <li>Beeswax</li>
+                <li>Sweet almond oil</li>
+                <li>Shea butter</li>
+                <li>Lavender essential oil</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SUPPLEMENTS ===== -->
+    <section class="category-section" id="supplements" data-category="supplements">
+      <h2 class="category-heading">Supplements</h2>
+      <div class="product-grid">
+
+        <article class="product-card full-card" id="ashwagandha-root-powder" data-category="supplements">
+          <div class="card-image large">🌰</div>
+          <div class="card-body">
+            <span class="category-badge">Supplements</span>
+            <h3>Ashwagandha Root Powder</h3>
+            <p class="product-desc">An adaptogenic root powder to support stress resilience and vitality.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Certified organic Ashwagandha root (Withania somnifera)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card full-card" id="turmeric-black-pepper" data-category="supplements">
+          <div class="card-image large">🟡</div>
+          <div class="card-body">
+            <span class="category-badge">Supplements</span>
+            <h3>Turmeric &amp; Black Pepper Blend</h3>
+            <p class="product-desc">A bioavailable anti-inflammatory supplement for daily wellness support.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Organic turmeric root powder</li>
+                <li>Black pepper (BioPerine)</li>
+                <li>Ginger root powder</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SKINCARE ===== -->
+    <section class="category-section" id="skincare" data-category="skincare">
+      <h2 class="category-heading">Skincare</h2>
+      <div class="product-grid">
+
+        <article class="product-card full-card" id="rose-aloe-face-serum" data-category="skincare">
+          <div class="card-image large">🌹</div>
+          <div class="card-body">
+            <span class="category-badge">Skincare</span>
+            <h3>Rose &amp; Aloe Face Serum</h3>
+            <p class="product-desc">A hydrating botanical serum to soothe and nourish all skin types.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Aloe vera gel</li>
+                <li>Rose hip oil</li>
+                <li>Jojoba oil</li>
+                <li>Rose water</li>
+                <li>Vitamin E</li>
+                <li>Lavender essential oil</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card full-card" id="green-tea-brightening-mask" data-category="skincare">
+          <div class="card-image large">🍵</div>
+          <div class="card-body">
+            <span class="category-badge">Skincare</span>
+            <h3>Green Tea Brightening Mask</h3>
+            <p class="product-desc">A clarifying clay mask with antioxidant herbs to refresh and brighten skin.</p>
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul>
+                <li>Kaolin clay</li>
+                <li>Matcha green tea powder</li>
+                <li>Turmeric</li>
+                <li>Aloe vera</li>
+                <li>Honey</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">The Green Method</span>
+        <p>Pure herbal products. No preservatives. Ever.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/products.html">Shop</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 The Green Method. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Category filter script -->
+  <script>
+    function filterCategory(cat) {
+      // Update active button
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      // Show/hide category sections
+      document.querySelectorAll('.category-section').forEach(section => {
+        if (cat === 'all' || section.dataset.category === cat) {
+          section.style.display = '';
+        } else {
+          section.style.display = 'none';
+        }
+      });
+    }
+
+    // On page load, check URL hash for category
+    window.addEventListener('load', () => {
+      const hash = window.location.hash.replace('#', '');
+      const categories = ['teas', 'tinctures', 'salves', 'supplements', 'skincare'];
+      if (categories.includes(hash)) {
+        filterCategory(hash);
+        document.querySelector(`[onclick="filterCategory('${hash}')"]`)?.classList.add('active');
+        document.querySelector('.filter-btn.active:first-child')?.classList.remove('active');
+      }
+    });
+  </script>
+
+</body>
+</html>
